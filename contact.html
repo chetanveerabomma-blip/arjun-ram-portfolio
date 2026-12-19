@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CUSTOMIZE: Update page title, description, canonical URL, and social tags -->
+  <title>Contact Arjun Ram — Get in Touch</title>
+  <meta name="description" content="Contact Arjun Ram via the accessible inquiry form, email, or GitHub and LinkedIn to discuss front-end engineering and accessibility work.">
+  <link rel="canonical" href="https://arjunram.example.com/contact.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact Arjun Ram — Get in Touch">
+  <meta property="og:description" content="Contact Arjun Ram via the accessible inquiry form, email, or GitHub and LinkedIn to discuss front-end engineering and accessibility work.">
+  <meta property="og:image" content="https://arjunram.example.com/images/og-preview.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arjunram.example.com/contact.html">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Arjun Ram — Get in Touch">
+  <meta name="twitter:description" content="Contact Arjun Ram via the accessible inquiry form, email, or GitHub and LinkedIn to discuss front-end engineering and accessibility work.">
+  <meta name="twitter:image" content="https://arjunram.example.com/images/og-preview.png">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Pre-paint theme initialization -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="index.html">
+        <span class="site-header__brand-mark" aria-hidden="true">AR</span>
+        <span class="site-header__brand-text">Arjun Ram</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul id="primary-nav-list" class="primary-nav__list">
+          <li class="primary-nav__item"><a class="primary-nav__link" href="index.html">Home</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="about.html">About</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="projects.html">Projects</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__controls">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+        >
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-controls="primary-nav-list"
+          aria-expanded="false"
+          aria-label="Open navigation menu"
+        >
+          <svg class="menu-toggle__icon menu-toggle__icon--open" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg class="menu-toggle__icon menu-toggle__icon--close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="page__main" tabindex="-1">
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="page-intro">
+          <p class="eyebrow">Contact</p>
+          <h1 id="contact-heading" class="page-intro__title">Contact Arjun Ram</h1>
+          <p class="lead">
+            Have a project, accessibility audit, or engineering role in mind? Send a message using the form below or reach out directly.
+          </p>
+        </div>
+
+        <div class="bento-grid contact-bento">
+          <!-- Accessible Contact Form -->
+          <section class="bento-card bento-span-2 reveal-card" aria-labelledby="form-heading">
+            <h2 id="form-heading">Send a message</h2>
+            <p class="form-note">
+              All fields marked with <strong>(required)</strong> must be filled out before submitting.
+            </p>
+
+            <!-- Screen-reader polite status region for validation errors and submission success -->
+            <div
+              id="form-status"
+              class="form-status"
+              aria-live="polite"
+              aria-atomic="true"
+              tabindex="-1"
+            ></div>
+
+            <form id="contact-form" class="contact-form" action="#form-status" method="post">
+              <fieldset class="contact-form__fieldset">
+                <legend class="contact-form__legend">Your contact details</legend>
+
+                <div class="contact-form__row">
+                  <div class="contact-form__field">
+                    <label class="contact-form__label" for="contact-name">
+                      Name <span class="required-badge">(required)</span>
+                    </label>
+                    <input
+                      class="contact-form__input"
+                      id="contact-name"
+                      name="name"
+                      type="text"
+                      autocomplete="name"
+                      required
+                      aria-describedby="contact-name-hint contact-name-error"
+                    >
+                    <p id="contact-name-hint" class="field-hint">Enter your full name.</p>
+                    <p id="contact-name-error" class="field-error" hidden></p>
+                  </div>
+
+                  <div class="contact-form__field">
+                    <label class="contact-form__label" for="contact-email">
+                      Email <span class="required-badge">(required)</span>
+                    </label>
+                    <input
+                      class="contact-form__input"
+                      id="contact-email"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      required
+                      aria-describedby="contact-email-hint contact-email-error"
+                    >
+                    <p id="contact-email-hint" class="field-hint">Example: name@domain.com. Used only to reply to you.</p>
+                    <p id="contact-email-error" class="field-error" hidden></p>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="contact-form__fieldset">
+                <legend class="contact-form__legend">Inquiry details</legend>
+
+                <div class="contact-form__field">
+                  <label class="contact-form__label" for="contact-subject">
+                    Subject <span class="required-badge">(required)</span>
+                  </label>
+                  <input
+                    class="contact-form__input"
+                    id="contact-subject"
+                    name="subject"
+                    type="text"
+                    required
+                    aria-describedby="contact-subject-error"
+                  >
+                  <p id="contact-subject-error" class="field-error" hidden></p>
+                </div>
+
+                <div class="contact-form__field">
+                  <label class="contact-form__label" for="contact-message">
+                    Message <span class="required-badge">(required)</span>
+                  </label>
+                  <textarea
+                    class="contact-form__input contact-form__textarea"
+                    id="contact-message"
+                    name="message"
+                    rows="6"
+                    required
+                    aria-describedby="contact-message-hint contact-message-error"
+                  ></textarea>
+                  <p id="contact-message-hint" class="field-hint">Share your project scope, timeline, or question (at least 10 characters).</p>
+                  <p id="contact-message-error" class="field-error" hidden></p>
+                </div>
+              </fieldset>
+
+              <button type="submit" class="btn btn--primary btn--lg contact-form__submit">Send message</button>
+            </form>
+          </section>
+
+          <!-- Direct Contact Details -->
+          <aside class="bento-card contact-details reveal-card" aria-labelledby="direct-contact-heading">
+            <h2 id="direct-contact-heading">Other ways to connect</h2>
+            <!-- CUSTOMIZE: Replace email, location, and profile links -->
+            <address class="contact-address">
+              <p class="contact-address__item">
+                <strong>Email</strong>
+                <a href="mailto:hello@arjunram.example.com">hello@arjunram.example.com</a>
+              </p>
+              <p class="contact-address__item">
+                <strong>Location</strong>
+                <span>Seattle, Washington, USA</span>
+              </p>
+            </address>
+
+            <h3 class="contact-details__heading">Online profiles</h3>
+            <ul class="bullet-list">
+              <li>
+                <a href="https://github.com/arjunram-example" target="_blank" rel="noopener noreferrer">
+                  Arjun Ram on GitHub
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/arjunram-example" target="_blank" rel="noopener noreferrer">
+                  Arjun Ram on LinkedIn
+                </a>
+              </li>
+            </ul>
+
+            <h3 class="contact-details__heading">Response time</h3>
+            <p class="muted-text">
+              I typically reply within two business days.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__meta">
+        <p class="site-footer__copyright">&copy; <time datetime="2026">2026</time> Arjun Ram. Built with semantic HTML5 and CSS Grid.</p>
+        <address class="site-footer__address">
+          <a href="mailto:hello@arjunram.example.com">hello@arjunram.example.com</a>
+          <span aria-hidden="true">·</span>
+          <span>Seattle, WA</span>
+        </address>
+      </div>
+      <div class="site-footer__right">
+        <nav aria-label="Footer navigation">
+          <ul class="site-footer__nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+        <ul class="social-links" aria-label="Social links">
+          <li>
+            <a class="social-links__item" href="https://github.com/arjunram-example" target="_blank" rel="noopener noreferrer" aria-label="Arjun Ram on GitHub">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-links__item" href="https://www.linkedin.com/in/arjunram-example" target="_blank" rel="noopener noreferrer" aria-label="Arjun Ram on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-links__item" href="mailto:hello@arjunram.example.com" aria-label="Email Arjun Ram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

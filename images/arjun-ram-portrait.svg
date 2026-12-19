@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-labelledby="portrait-title">
+  <title id="portrait-title">Minimalist geometric portrait illustration of Arjun Ram</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe" />
+      <stop offset="55%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#eff6ff" />
+    </linearGradient>
+    <linearGradient id="jacketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.06" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="28" fill="url(#bgGrad)" />
+  <circle cx="160" cy="148" r="118" fill="none" stroke="url(#ringGrad)" stroke-width="2" />
+  <circle cx="256" cy="68" r="32" fill="#2563eb" opacity="0.12" />
+  <circle cx="64" cy="96" r="16" fill="#1d4ed8" opacity="0.10" />
+  <circle cx="72" cy="252" r="24" fill="#3b82f6" opacity="0.10" />
+  <path d="M68 292c0-52 41-94 92-94s92 42 92 94v28H68v-28z" fill="url(#jacketGrad)" />
+  <path d="M132 204l28 34 28-34" fill="none" stroke="#93c5fd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+  <rect x="142" y="168" width="36" height="40" rx="14" fill="#93c5fd" />
+  <circle cx="160" cy="126" r="54" fill="#1e40af" />
+  <circle cx="160" cy="126" r="42" fill="#bfdbfe" />
+  <path d="M118 118c4-32 24-48 48-46 22 2 38 18 36 46-12-10-26-14-44-14s-30 4-40 14z" fill="#0f172a" />
+  <rect x="128" y="120" width="24" height="14" rx="7" fill="none" stroke="#0f172a" stroke-width="3.5" />
+  <rect x="168" y="120" width="24" height="14" rx="7" fill="none" stroke="#0f172a" stroke-width="3.5" />
+  <line x1="152" y1="127" x2="168" y2="127" stroke="#0f172a" stroke-width="3.5" />
+  <path d="M148 148c4 5 8 7 12 7s8-2 12-7" fill="none" stroke="#1e3a8a" stroke-width="3.5" stroke-linecap="round" />
+  <rect x="44" y="256" width="232" height="1.5" fill="#ffffff" opacity="0.22" />
+</svg>
